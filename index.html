@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KevinSt — Desarrollador</title>
+
+  <!-- Google Fonts: Syne (display) + DM Mono (body/code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 (iconos) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Hoja de estilos principal -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- =====================================================
+       NAVBAR FIJO
+  ====================================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <!-- Logo / Nombre -->
+      <a href="#hero" class="nav-logo">KS<span class="dot">.</span></a>
+
+      <!-- Links de navegación -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"    class="nav-link">Sobre mí</a></li>
+        <li><a href="#projects" class="nav-link">Proyectos</a></li>
+        <li><a href="#contact"  class="nav-link">Contacto</a></li>
+      </ul>
+
+      <!-- Controles del lado derecho -->
+      <div class="nav-actions">
+        <!-- Botón modo oscuro / claro -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+
+        <!-- Hamburguesa (móvil) -->
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =====================================================
+       HERO
+  ====================================================== -->
+  <section class="hero" id="hero">
+    <!-- Fondo decorativo con cuadrícula y blob -->
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+
+    <div class="hero-content reveal">
+      <!-- Etiqueta pequeña -->
+      <span class="hero-tag">
+        <i class="fa-solid fa-terminal"></i>&nbsp; Desarrollador Junior
+      </span>
+
+      <!-- Título principal con efecto typewriter -->
+      <h1 class="hero-title">
+        Hola, soy <span class="highlight" id="typedName"></span>
+      </h1>
+
+      <!-- Subtítulo rotativo -->
+      <p class="hero-sub">
+        Construyo <span class="rotating-text" id="rotatingText"></span>
+      </p>
+
+      <!-- Botones CTA -->
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary">
+          <i class="fa-solid fa-paper-plane"></i> Contáctame
+        </a>
+        <a href="#projects" class="btn btn-ghost">
+          Ver proyectos <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       SOBRE MÍ
+  ====================================================== -->
+  <section class="about" id="about">
+    <div class="container">
+
+      <!-- Encabezado de sección -->
+      <div class="section-header reveal">
+        <span class="section-tag">01 — Sobre mí</span>
+        <h2 class="section-title">Quién soy</h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Tarjeta con foto / avatar -->
+        <div class="about-visual reveal">
+          <div class="avatar-wrap">
+            <!-- Avatar generado con iniciales -->
+            <div class="avatar-img">
+              <span></span>
+            </div>
+            <!-- Decoración flotante -->
+            <div class="avatar-badge">
+              <i class="fa-brands fa-python"></i>
+            </div>
+          </div>
+          <!-- Stat chips -->
+          <div class="stat-chips">
+            <div class="chip"><i class="fa-solid fa-code"></i>Backend Python</div>
+            <div class="chip"><i class="fa-solid fa-server"></i> Django Apps </div>
+            <div class="chip"><i class="fa-solid fa-database"></i> Diseño Bases De Datos </div>
+            <div class="chip"><i class="fa-solid fa-layer-group"></i> Arquitectura CRUD </div>
+            <div class="chip"><i class="fa-solid fa-brain"></i> Enfoque práctico </div>
+          </div>
+        </div>
+
+        <!-- Texto + habilidades -->
+        <div class="about-text reveal">
+          <p class="about-desc">
+            Desarrollador junior con enfoque en <strong> Python </strong> y experiencia básica en <Strong> JavaScript</Strong>, <strong> PHP </strong> y <strong>MySQL</strong>. 
+            En búsqueda de oportunidades de prácticas profesionales que me permitan aplicar mis conocimientos,desarrollar aplicaciones útiles, fortalecer mi lógica de programación 
+            y continuar mi crecimiento en el desarrollo de software.
+          </p>
+          <p class="about-desc">
+            Disfruto tanto del backend como de crear 
+            interfaces de escritorio y web interactivas.
+          </p>
+
+          <!-- Habilidades -->
+          <h3 class="skills-title">Stack técnico</h3>
+          <div class="skills-grid">
+            <div class="skill-card">
+              <i class="fa-brands fa-python"></i>
+              <span>Python</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="50"></div></div>
+            </div>
+            <div class="skill-card">
+              <i class="fa-brands fa-js"></i>
+              <span>JavaScript</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="25"></div></div>
+            </div>
+            <div class="skill-card">
+              <i class="fa-brands fa-php"></i>
+              <span>Php</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="50"></div></div>
+            </div>
+            <div class="skill-card">
+              <i class="fa-solid fa-database"></i>
+              <span>MySQL</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="50"></div></div>
+            </div>
+              <div class="skill-card">
+              <i class=" fa-solid fa-window-maximize"></i>
+              <span>Tkinter</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="15"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================
+       PROYECTOS
+  ====================================================== -->
+<section class="projects" id="projects">
+    <h2 class="section-title">Mis Proyectos</h2>
+<br><br>
+    <div class="cards-container">
+        <div class="card">
+              <h3 class="section-tag" style="font-size: 15px;">Aplicación de escritorio (Tkinter)</h3>
+      
+            <img src="img/Tkinter.png" alt="Proyecto 1">
+
+            <div class="overlay">
+                <h3>App Inventario </h3>
+               <p style="font-size: 15px;">
+                  Aplicación de escritorio orientada a la gestión de inventario, que permite administrar productos, clientes y pedidos mediante operaciones CRUD. 
+                  Incluye control de registros, organización eficiente de datos y una interfaz intuitiva para facilitar la gestión diaria del negocio.
+              </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3 class="section-tag" style="font-size: 15px;">Aplicativo Web (Python - Django)</h3>
+            <img src="img/Stok1.png" alt="Proyecto 2">
+
+            <div class="overlay">
+                <h3>Aplicativo Web - Stokio</h3>
+              <p style="font-size: 15px;">
+                  Aplicación web desarrollada con Django para la gestión de inventario, que permite administrar productos, usuarios y operaciones en tiempo real. 
+                  Implementa autenticación, control de roles y consumo de datos dinámico, 
+                  ofreciendo una solución escalable y eficiente para el manejo de stock.
+              </p>
+
+                 <div class="buttons">
+                    <a href="https://github.com/KevinSt-01/stokio-django" target="_blank">GitHub</a>
+                </div>
+            </div> 
+            <br><br>
+        </div>
+
+           <div class="card">
+            <h3 class="section-tag" style="font-size: 15px;">Aplicativo web - BarberZone (Php)</h3>
+            <img src="img/barber.png" alt="Proyecto 2">
+
+            <div class="overlay">
+                <h3>Aplicativo Web - BarberZone</h3>
+              <p style="font-size: 15px;">
+                BarberZone es un sistema para gestionar una barbería. 
+                Permite a los clientes agendar citas según disponibilidad y a los barberos o administradores organizar 
+                horarios y llevar el control de los servicios. Toda la información se guarda en una base de datos para mantener el negocio ordenado y automatizado.
+              </p>
+            </div> 
+            <br><br>
+        </div>
+
+    </div>
+</section>
+  <!-- =====================================================
+       CONTACTO
+  ====================================================== -->
+  <section class="contact" id="contact">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <span class="section-tag">03 — Contacto</span>
+        <h2 class="section-title">¡Hablemos!</h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Info de contacto -->
+        <div class="contact-info reveal">
+          <p class="contact-text">
+          "La disciplina es lo que te mantiene avanzando cuando la motivación desaparece, y ahí es donde realmente empiezas a mejorar".
+          </p>
+          <ul class="contact-list">
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:stiventaborda10@gmail.com">stiventaborda10@gmail.com</a>
+            </li>
+            <li>
+              <i class="fa-brands fa-github"></i>
+              <a href="https://github.com/KevinSt-01" target="_blank">github.com/kevinst</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Formulario -->
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+
+            <div class="form-group">
+              <label for="name">Nombre</label>
+              <input type="text" id="name" name="name" placeholder="Tu nombre completo" required />
+              <span class="form-error" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" placeholder="tu@correo.com" required />
+              <span class="form-error" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="5" placeholder="Cuéntame sobre tu proyecto…" required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fa-solid fa-paper-plane"></i> Enviar mensaje
+            </button>
+
+            <!-- Mensaje de éxito -->
+            <div class="form-success" id="formSuccess">
+              <i class="fa-solid fa-circle-check"></i> ¡Mensaje enviado! Te respondo pronto.
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-copy">
+        &copy; 2026 <strong>KevinSt</strong> — Diseñado &amp; desarrollado con 
+        <i class="fa-solid fa-heart" style="color:var(--accent)"></i>
+      </p>
+      <div class="footer-socials">
+        <a href="https://github.com/KevinSt-01"    target="_blank" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="mailto:stiventaborda10@gmail.com" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+<div class="image-modal" id="imageModal">
+    <span class="close">&times;</span>
+    <img class="modal-img" id="modalImg">
+</div>
+
+
+
+
+  <!-- JS principal -->
+  <script src="script.js"></script>
+  <script src="Modal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>  
+    emailjs.init("wQ17Bsc25es1kQZyp")
+  </script>
+  
+
+</body>
+</html>
